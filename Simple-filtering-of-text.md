@@ -1,15 +1,34 @@
-*  Get all details for all French language films.
-> Select * <br> From films <br> Where language = 'French'
-<br>
+`Question` Get all details for all French language films.
+```
+Select *
+From films
+Where language = 'French'
+```
 
-* Get the name and birth date of the person born on November 11th, 1974. Remember to use ISO date format (`'1974-11-11'`)!
-> Select name, birthdate <br> From people <br> Where birthdate = '1974-11-11'
-<br>
+***
 
-*  Get the number of Hindi language films.
-> Select Count(*) <br> From films <br> Where language = 'Hindi'
-<br>
+`Question` Get the name and birth date of the person born on November 11th, 1974. Remember to use ISO date format (`'1974-11-11'`)!
+```
+Select name, birthdate
+From people
+Where birthdate = '1974-11-11'
+```
 
-* Get all details for all films with an R certification.
-> Select * <br> From films <br> Where certification = 'R'
-<br>
+***
+
+`Question`  Get the number of Hindi language films.
+```
+Select Count(*)
+From films
+Where language = 'Hindi'
+```
+
+***
+
+`Question` Get all details for all films with an R certification.
+```
+Select * 
+From films
+Where certification = 'R'
+```
+
