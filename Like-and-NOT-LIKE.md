@@ -7,7 +7,7 @@ From people
 Where name Like 'B%' 
 ```
 
-<br>
+***
 
 `Question` Get the names of people whose names have 'r' as the second letter. The pattern you need is `'_r%'`.
 ```
