@@ -1,15 +1,26 @@
-* Count the number of rows in the `people` table.
-> Select Count(*) <br> From people
-<br>
+`Question` Count the number of rows in the `people` table.
+```
+Select Count(*)
+From people
+```
+***
+`Question` Count the number of (non-missing) birth dates in the `people` table.
+```
+Select Count(birthdate)
+From people
+```
+***
+`Question` Count the number of unique birth dates in the `people` table.
+```
+Select Count(Distinct birthdate)
+From people
+```
 
-*  Count the number of (non-missing) birth dates in the `people` table.
-> Select Count(birthdate) <br> From people
-<br>
+***
 
-* Count the number of unique birth dates in the `people` table.
-> Select Count(Distinct birthdate) <br> From people
-<br>
-
-* Count the number of unique languages in the `films` table.
-> Select Count(Distinct language) <br> From films
+`Question` Count the number of unique languages in the `films` table.
+```
+Select Count(Distinct language)
+From films
+```
 <br>
